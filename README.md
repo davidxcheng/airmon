@@ -31,6 +31,11 @@ This is the recommended layout for a pico project and this repo does not include
 - Pico SDK
   - `gcc-arm-none-eabi` - cross-compiler to compile for the `RP2350` chip
 
+#### Installing the Pico SDK
+
+Unzipping `pico-sdk-2.1.1.tar.gz` will not work if it's a pico w board and you wish to use any wireless feature. The pico git repository uses git modules and the tar file does not include the repositories of the submodules. Instead, `git clone` the [Raspberry Pi Pico SDK repository](https://github.com/raspberrypi/pico-sdk.git) and then run `git submodule update --init`. This will clone code into the `lib` directory.
+
+
 ### Let's build
 
 ```sh
