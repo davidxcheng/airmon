@@ -13,6 +13,7 @@ add_executable(airmon main.c)
 
 target_link_libraries(airmon
   pico_stdlib
+  pico_cyw43_arch_lwip_threadsafe_background
 )
 
 # Enable output
